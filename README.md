@@ -1,1 +1,2 @@
-# recipes_william
+# Repository for Recipes
+Favorite Recipes for Winter
